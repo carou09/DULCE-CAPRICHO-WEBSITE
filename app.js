@@ -1,8 +1,8 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
-const events=['Cumpleaños','Bodas','XV años','Baby Shower','Infantiles','Caprichitos']
+const events=['Bodas','XV años','Baby Shower','Cumpleaños','Infantiles','Caprichitos']
 const cakes=['Rosas y perlas','Cupcakes rosas con chocolate','Goku','Rosca Hershey’s','Tentación de fresa','XV gótico']
 const alt=['Pastel rosa y blanco con flores y perlas','Cupcakes rosas con fresas y perlas','Pastel naranja y azul de Goku','Rosca con barras de chocolate Hershey’s','Pastel rectangular cubierto de fresas','Pastel negro con fresas y corazones rojos']
-const groups=[[3,0,2],[0],[5,0],[1],[2],[4,3,1]]
+const groups=[[0],[5,0],[1],[3,0,2],[2],[4,3,1]]
 const form=$('form'),field=n=>form.elements.namedItem(n),steps=all('fieldset')
 const track=event=>{(window.dataLayer??=[]).push({event});window.fbq?.('trackCustom',event)}
 const url=t=>'https://wa.me/528126168633?text='+encodeURIComponent(t)
