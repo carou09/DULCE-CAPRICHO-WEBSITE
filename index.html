@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pasteles personalizados en Monterrey | Dulce Capricho</title>
+<meta name="description" content="Cotiza pasteles personalizados en Monterrey, Nuevo León. Elige un diseño o comparte tu idea, fecha y número de invitados por WhatsApp con Dulce Capricho.">
+<link rel="canonical" href="https://dulcecapricho.ugaldegroup.com/">
+<meta property="og:title" content="Dulce Capricho · Pasteles personalizados en Monterrey">
+<meta property="og:description" content="¿Ya tienes fecha? Elige un diseño y cotiza tu pastel por WhatsApp.">
+<meta property="og:image" content="https://dulcecapricho.ugaldegroup.com/portada.jpg">
+<meta property="og:url" content="https://dulcecapricho.ugaldegroup.com/"><meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Dulce Capricho","telephone":"+528126168633","areaServed":"Monterrey, Nuevo León, México","url":"https://dulcecapricho.ugaldegroup.com/","image":"https://dulcecapricho.ugaldegroup.com/portada.jpg","sameAs":["https://www.instagram.com/dulcecaprichomty.mx/"]}</script></head>
+<body id="inicio">
+<svg style="display:none"><symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.6 17A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" d="M8 6.4Q6 7 6.6 10Q8.8 16 15 17.6Q18 17.5 18 15L14.6 13.4L13 15Q10 13.5 9 11L10.4 9.5L9.1 6.4Z"/></symbol></svg>
+<header><div class="wrap bar"><a class="brand" href="#inicio"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 40H44M8 39V23Q8 17 14 17H34Q40 17 40 23V39M8 24Q13 31 18 24Q24 31 30 24Q35 31 40 24M24 17V13C8 4 22 0 24 6C26 0 40 4 24 13M8 34H40"/></svg><span>Dulce Capricho<small>PASTELERÍA</small></span></a>
+<nav id="menu"><a href="#cotizar">Cotizar</a><a href="#galeria">Galería</a><a href="#sabores">Sabores</a><a href="#faq">Preguntas frecuentes</a></nav>
+<a class="btn chat">WhatsApp</a><button id="toggle" aria-label="Menú" aria-expanded="false">☰</button></div></header>
+<main>
+<div class="hero"><div class="wrap stage">
+<div class="copy"><div class="eyebrow"><i></i> MONTERREY, NUEVO LEÓN</div>
+<h1>Pasteles<br>personalizados<br><em>en Monterrey</em></h1>
+<p>De tu idea a la primera rebanada. Cuéntanos qué celebras y para cuántas personas. Te cotizamos por WhatsApp.</p>
+<div class="actions"><a class="btn chat">Cotizar por WhatsApp</a><a class="btn outline" href="#galeria">Ver diseños <span>↓</span></a></div>
+<div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10H21M8 2V8M16 2V8M9 15L11 17L15 13"/></svg>Pide con al menos 7 días hábiles de anticipación.</div></div>
+<div class="visual"><button id="feature"><img fetchpriority="high" src="0.webp" alt="Pastel rosa y blanco con flores, perlas y letrero dorado"></button>
+<div class="slider"><button aria-label="Diseño anterior" id="prev">←</button><div id="dots"></div><button aria-label="Siguiente diseño" id="next">→</button></div></div>
+</div></div>
+<section class="wrap"><div class="k">♥</div><h2>¿Qué vas a <em>celebrar?</em></h2><div id="events"></div></section>
+<section id="galeria"><div class="wrap"><div class="eyebrow">GALERÍA</div><h2>Encuentra tu <em>inspiración</em></h2><div id="filters"></div><div id="cards"></div></div></section>
+<section class="wrap" id="cotizar"><h2>Arma tu capricho <em>en 1 minuto</em></h2>
+<form novalidate><div id="step" class="eyebrow" aria-live="polite"></div>
+<fieldset><label>Evento *<select name="Evento" required><option value="">Selecciona tu evento</option></select></label>
+<label>Fecha *<input type="date" name="Fecha" required></label>
+<label>Personas *<input name="Personas" type="number" min="1" required inputmode="numeric"></label>
+<label>Tipo de pastel<input name="Tipo" placeholder="Pastel, cupcakes…" maxlength="60"></label>
+<p>Fechas sujetas a disponibilidad. Con menos de 7 días hábiles se requiere cotización especial y se aplica un costo extra.</p></fieldset>
+<fieldset hidden><label>Diseño o estilo<input name="Diseño" maxlength="90"></label><label>Sabor que te gustaría<input name="Sabor" maxlength="50"></label><label>Relleno que prefieres<input name="Relleno" maxlength="50"></label><label>Extras<input name="Extras" maxlength="80"></label>
+<label class="wide">Foto de inspiración (opcional)<input type="file" accept="image/*" id="photo"></label><img hidden id="preview" alt="Tu referencia"><p>La foto se queda en tu dispositivo. Al abrir WhatsApp, adjúntala en el chat con el botón + o el clip.</p></fieldset>
+<fieldset hidden><label>Nombre *<input name="Nombre" autocomplete="name" required pattern=".*\S.*" maxlength="60"></label>
+<label>WhatsApp *<input name="WhatsApp" type="tel" autocomplete="tel" required maxlength="20" placeholder="10 dígitos o +52"></label>
+<label>Correo electrónico<input type="email" name="Correo" autocomplete="email" maxlength="90"></label><label>Zona de entrega<input name="Zona" placeholder="Colonia y municipio" maxlength="90"></label>
+<label class="wide">Comentarios<textarea name="Comentarios" maxlength="300"></textarea></label><p>Al continuar, compartirás los datos con WhatsApp para preparar tu solicitud. Revisa el mensaje y pulsa Enviar en el chat.</p></fieldset>
+<div class="actions"><button class="btn outline" type="button" id="back">Atrás</button><button class="btn" id="go">Continuar →</button></div>
+<div role="status" id="result"></div></form></section>
+<section id="como"><div class="wrap"><h2>De tu idea a <em>tu pastel</em></h2><div class="three"><article><h3>01 · Cuéntanos tu idea</h3>Elige una foto y dinos cuándo y con quién vas a celebrar.</article><article><h3>02 · Recibe tu cotización</h3>Revisamos tu fecha y te compartimos los detalles por WhatsApp.</article><article><h3>03 · Confirma tu pedido</h3>Una vez confirmado, preparamos tu pastel para la fecha acordada.</article></div></div></section>
+<section id="sabores" class="wrap"><h2>Sabores, rellenos <em>y porciones</em></h2><div class="three"><article><h3>El sabor</h3>Escribe tu favorito o pide la lista disponible para tu fecha.</article><article><h3>El relleno</h3>¿Buscas algo ligero o intenso? Te ayudamos a combinarlo con el pan que elijas.</article><article><h3>El tamaño</h3>Calcula una porción por invitado. Si habrá mesa de postres, avísanos para ajustar el tamaño.</article></div></section>
+<section class="wrap" id="faq"><h2>Preguntas <em>frecuentes</em></h2></section></main>
+<footer><h2>¿Ya tienes fecha?</h2><a class="btn chat">Cotizar mi pastel por WhatsApp</a><p>Dulce Capricho · Monterrey, Nuevo León<br>Atención de 8 a. m. a 8 p. m. · <a href="tel:+528126168633" data-track="llamada">+52 81 2616 8633</a></p><a data-track="instagram" href="https://www.instagram.com/dulcecaprichomty.mx/">Instagram @dulcecaprichomty.mx</a> · Facebook: Dulce Capricho | Pasteleria</footer>
+<a id="float" class="chat" aria-label="Cotizar por WhatsApp"></a></body></html>
+
