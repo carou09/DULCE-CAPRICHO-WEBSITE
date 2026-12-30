@@ -6,7 +6,7 @@ const groups=[[0,2,3],[0],[5,0],[1],[2],[4,3,1]]
 const form=$('form'),field=n=>form.elements.namedItem(n),steps=all('fieldset')
 const track=event=>{(window.dataLayer??=[]).push({event});window.fbq?.('trackCustom',event)}
 const url=t=>'https://wa.me/528126168633?text='+encodeURIComponent(t)
-const intro='Hola, me gustaría cotizar un pastel'
+const intro='¡Hola, buen día! 🍰 Me gustaría cotizar un pastel, por favor.'
 let slide=0,filter=-1,page=0
 const icon='<svg aria-hidden="true"><use href="#wa"/></svg>'
 all('.chat').forEach(a=>{
