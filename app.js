@@ -6,18 +6,14 @@ const groups=[[0,2,3],[0],[5,0],[1],[2],[4,3,1]]
 const form=$('form'),field=n=>form.elements.namedItem(n),steps=all('fieldset')
 const track=event=>{(window.dataLayer??=[]).push({event});window.fbq?.('trackCustom',event)}
 const url=t=>'https://wa.me/528126168633?text='+encodeURIComponent(t)
-const intro='¡Hola, Dulce Capricho! Quiero cotizar un pastel personalizado en Monterrey.'
+const intro='Hola, me gustaría cotizar un pastel'
 let slide=0,filter=-1,page=0
 const icon='<svg aria-hidden="true"><use href="#wa"/></svg>'
 all('.chat').forEach(a=>{
  a.insertAdjacentHTML('afterbegin',icon)
- a.href=url(intro+' ¿Qué datos necesitan para revisar mi fecha?')
+ a.href=url(intro)
  a.target='_blank';a.rel='noopener'
- a.onclick=()=>{if(a.id==='float'){
- let section=all('main>section,footer').find(x=>{let b=x.getBoundingClientRect();return b.top<innerHeight*.5&&b.bottom>innerHeight*.5})
- let context=section?.id==='galeria'&&filter>=0?events[filter]:section?.id==='cotizar'?field('Diseño').value||field('Evento').value:section?.querySelector('h2')?.textContent
- a.href=url(intro+(section?' Estoy viendo: '+(context||'el cotizador')+'.':' Me interesa el diseño '+cakes[slide]+'.'))
- }track('whatsapp_click')}
+ a.onclick=()=>track('whatsapp_click')
 })
 all('[data-track]').forEach(a=>a.onclick=()=>track(a.dataset.track+'_click'))
 $('#toggle').onclick=()=>$('#toggle').setAttribute('aria-expanded',$('#menu').classList.toggle('open'))
