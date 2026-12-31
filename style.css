@@ -8,3 +8,10 @@ section,footer{text-align:center;padding:64px 0}.hero+section{padding-top:35px}.
 @media(max-width:370px){.bar .btn{font-size:0;gap:0}.actions .btn{padding:11px 9px;font-size:13px}}
 #feature img{object-position:50% 29%}@media(max-width:760px){#feature img{object-position:50% 20%}}
 .btn svg{height:23px}#float svg{height:32px}.bar .btn svg{height:21px}
+
+.brand img{width:clamp(160px,19vw,265px);height:auto;display:block}
+.copy h1{font-size:min(4.45vw,63px);line-height:1.15}
+.copy h1 em{font-size:.84em}
+#faq details p{white-space:pre-line}
+#faq a{color:var(--r);text-decoration:underline}
+@media(max-width:760px){.copy h1{font-size:clamp(32px,9.3vw,52px)}.brand img{width:min(45vw,215px)}}

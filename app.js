@@ -83,12 +83,40 @@ form.onsubmit=e=>{
  $('#result').append(a);track('cotizacion_submit');a.click()
 }
 const faq=[
-['¿Con cuánta anticipación debo pedir?','Pide con al menos 7 días hábiles. Los pedidos con menos tiempo requieren cotización y tienen costo extra. Todas las fechas están sujetas a disponibilidad.'],
-['¿Necesito dar un anticipo?','Antes de confirmar, consulta por WhatsApp si tu pedido requiere anticipo y de cuánto sería.'],
-['¿Cómo puedo pagar?','Pide las formas de pago disponibles junto con tu cotización.'],
-['¿Pueden entregar en mi evento?','Incluye la colonia y el municipio para revisar la cobertura y el posible costo de entrega.'],
-['¿Puedo cambiar el diseño o la fecha?','Escríbenos en cuanto lo sepas para revisar qué ajustes son posibles según el avance de tu pedido.'],
-['¿Qué pasa si necesito cancelar?','Consulta las condiciones antes de confirmar. Si ya hiciste tu pedido, envíanos tu nombre y fecha por WhatsApp para revisar tu caso.'],
-['¿Pueden replicar una foto?','Mándanos la imagen y señala los detalles que más te gustan. Revisaremos qué podemos adaptar al tamaño de tu pastel antes de confirmar el diseño.']]
+  [
+    "¿Con cuánta anticipación debo pedir mi pastel?",
+    "Te recomendamos pedirlo con al menos 7 días hábiles de anticipación para asegurar tu fecha. ¿Lo necesitas antes? Escríbenos y revisamos disponibilidad. Los pedidos urgentes requieren cotización previa y pueden tener un costo adicional."
+  ],
+  [
+    "¿Necesito dar un anticipo?",
+    "Sí. Una vez que apruebas tu cotización, tu pedido queda apartado con un anticipo del 50%. El 50% restante se liquida al momento de recibir tu pastel."
+  ],
+  [
+    "¿Cómo puedo pagar?",
+    "Aceptamos efectivo, transferencia bancaria y tarjetas de crédito o débito, para que elijas la opción que te resulte más cómoda."
+  ],
+  [
+    "¿Pueden entregar mi pastel en el evento?",
+    "Sí. Compártenos la ubicación exacta de tu evento y te cotizamos el envío junto con tu pastel, para que no te preocupes por el traslado."
+  ],
+  [
+    "¿Puedo cambiar el diseño o la fecha de mi pedido?",
+    "Claro, solo avísanos con al menos 7 días de anticipación y revisamos qué ajustes son posibles según el avance de tu pedido. Si el cambio se solicita con menos tiempo o tu pastel ya está en preparación, puede aplicar un costo adicional."
+  ],
+  [
+    "¿Qué pasa si necesito cancelar mi pedido?",
+    "Entendemos que los planes pueden cambiar. Si necesitas cancelar, avísanos por WhatsApp lo antes posible. La devolución de tu anticipo dependerá de la anticipación con la que nos avises:\n\n11 días o más antes de tu evento: te devolvemos el 70% de tu anticipo.\n\nDe 10 a 7 días antes de tu evento: te devolvemos el 50% de tu anticipo.\n\nDe 6 a 0 días antes de tu evento: el anticipo no es reembolsable."
+  ],
+  [
+    "¿Pueden replicar una foto de referencia?",
+    "¡Nos encanta trabajar con tus ideas! Mándanos la imagen y cuéntanos qué detalles te gustan más. Revisaremos cómo adaptarlos al tamaño y diseño de tu pastel antes de confirmar tu pedido."
+  ],
+  [
+    "¿Tienes otra duda?",
+    "Escríbenos por WhatsApp y con gusto te ayudamos a cotizar tu pastel."
+  ]
+]
 for(const [q,a] of faq)$('#faq').insertAdjacentHTML('beforeend','<details><summary>'+q+'</summary><p>'+a+'</p></details>')
 const schema=document.createElement('script');schema.type='application/ld+json';schema.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))});document.head.append(schema)
+
+const help=$('#faq details:last-child p');help.innerHTML=help.textContent.replace('Escríbenos por WhatsApp','<a target="_blank" rel="noopener" href="'+url(intro)+'">Escríbenos por WhatsApp</a>');help.querySelector('a').onclick=()=>track('whatsapp_click')
