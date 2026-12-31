@@ -89,7 +89,7 @@ const faq=[
   ],
   [
     "¿Necesito dar un anticipo?",
-    "Sí. Una vez que apruebas tu cotización, tu pedido queda apartado con un anticipo del 50%. El 50% restante se liquida al momento de recibir tu pastel."
+    "Sí. Una vez que apruebas tu cotización, tu pedido queda apartado con un anticipo del 50%. El monto restante se liquida al momento de recibir tu pastel."
   ],
   [
     "¿Cómo puedo pagar?",
@@ -120,3 +120,24 @@ for(const [q,a] of faq)$('#faq').insertAdjacentHTML('beforeend','<details><summa
 const schema=document.createElement('script');schema.type='application/ld+json';schema.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))});document.head.append(schema)
 
 const help=$('#faq details:last-child p');help.innerHTML=help.textContent.replace('Escríbenos por WhatsApp','<a target="_blank" rel="noopener" href="'+url(intro)+'">Escríbenos por WhatsApp</a>');help.querySelector('a').onclick=()=>track('whatsapp_click')
+
+for(const group of all('.choices')){
+ const input=field(group.dataset.field)
+ const sync=()=>{
+  for(const b of group.children)b.setAttribute('aria-pressed',b.textContent===input.value)
+  $('#combo').hidden=!(field('Sabor').value||field('Relleno').value)
+ }
+ for(const option of input.list.options){
+  const b=document.createElement('button')
+  b.textContent=option.value
+  b.onclick=()=>{
+   input.value=input.value===option.value?'':option.value
+   $('#result').replaceChildren()
+   sync()
+  }
+  group.append(b)
+ }
+ input.addEventListener('input',sync)
+ sync()
+}
+$('#combo').onclick=()=>step(0)
